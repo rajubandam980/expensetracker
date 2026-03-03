@@ -1,0 +1,66 @@
+<div class="dashboard-container">
+  <h2>Dashboard</h2>
+
+  <button routerLink="/app/add-expense" class="add-btn">+ Add Expense</button>
+
+  <!-- TABLE -->
+  <ng-container *ngIf="expenses$ | async as expenses">
+
+    <table class="expense-table" *ngIf="expenses.length > 0; else noExpenses">
+      <thead>
+        <tr>
+          <th>Description</th>
+          <th>Amount</th>
+          <th>Date</th>
+          <!-- <th>Category</th> -->
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let exp of expenses">
+            <td>{{ exp.description }}</td>
+          <!-- <td>{{ exp.title }}</td> -->
+          <td>{{ exp.amount | currency }}</td>
+          <td>{{ exp.date | date:'shortDate' }}</td>
+          <!-- <td>{{ exp.category }}</td> -->
+          <td>
+            <button class="edit-btn" (click)="editExpense(exp.id)">Edit</button>
+            <button class="delete-btn" (click)="deleteExpense(exp.id)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- ✅ CHART AT BOTTOM -->
+<h2>Expense Chart</h2>
+
+    <div class="hero-right">
+      <div class="chart-card">
+        <h3>Monthly Overview</h3>
+
+        <div class="chart">
+          <div class="bar" style="height: 60%"></div>
+          <div class="bar" style="height: 80%"></div>
+          <div class="bar" style="height: 40%"></div>
+          <div class="bar" style="height: 70%"></div>
+          <div class="bar" style="height: 50%"></div>
+        </div>
+
+        <div class="labels">
+          <span>Food</span>
+          <span>Rent</span>
+          <span>Travel</span>
+          <span>Shop</span>
+          <span>Bills</span>
+        </div>
+      </div>
+    </div>
+
+  </ng-container>
+
+  <ng-template #noExpenses>
+    <div class="no-expenses">
+      No expenses found. Add your first expense!
+    </div>
+  </ng-template>
+</div>

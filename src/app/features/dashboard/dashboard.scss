@@ -1,0 +1,130 @@
+.dashboard-container {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: #3b82f6;
+  margin-bottom: 20px;
+}
+
+.add-btn {
+  display: block;
+  margin: 0 auto 20px auto;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #4f46e5, #3b82f6);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.add-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+.expense-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.expense-table th, .expense-table td {
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  text-align: center;
+}
+
+.expense-table th {
+  background-color: #f0f4ff;
+  color: #3b82f6;
+}
+
+.expense-table td button {
+  padding: 5px 8px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ef4444;
+  color: white;
+  cursor: pointer;
+}
+
+.expense-table td button:hover {
+  background-color: #b91c1c;
+}
+.edit-btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #3b82f6; /* blue */
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+  margin-right: 10px;
+}
+.delete-btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ef4444; /* red */
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+
+.no-expenses {
+  text-align: center;
+  margin-top: 20px;
+  color: #6b7280;
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.chart-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 25px;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  width: 300px;
+}
+
+/* CHART */
+.chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  height: 150px;
+  margin-top: 20px;
+}
+
+.bar {
+  flex: 1;
+  background: linear-gradient(to top, #6c63ff, #8f8bff);
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.bar:hover {
+  transform: scaleY(1.1);
+}
+.labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-top: 10px;
+  color: #ccc;
+}

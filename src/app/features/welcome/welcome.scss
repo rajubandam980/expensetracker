@@ -1,0 +1,131 @@
+.welcome-container {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+/* LEFT */
+.hero-left {
+  flex: 1;
+}
+
+.hero-left h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero-left p {
+  font-size: 18px;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.login-btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  background: #6c63ff;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #5548e0;
+}
+
+.register-btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: 1px solid #6c63ff;
+  background: transparent;
+  color: #6c63ff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-btn:hover {
+  background: #6c63ff;
+  color: white;
+}
+
+/* RIGHT CARD */
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.chart-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 25px;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  width: 300px;
+}
+
+/* CHART */
+.chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  height: 150px;
+  margin-top: 20px;
+}
+
+.bar {
+  flex: 1;
+  background: linear-gradient(to top, #6c63ff, #8f8bff);
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.bar:hover {
+  transform: scaleY(1.1);
+}
+
+/* LABELS */
+.labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-top: 10px;
+  color: #ccc;
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 60px;
+  gap: 20px;
+}
+
+.feature-card {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}

@@ -1,0 +1,61 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #4f46e5, #3b82f6);
+  color: white;
+  border-radius: 10px;
+  margin: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Left side (logo/title) */
+.navbar .logo {
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+/* Links container */
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+/* Links */
+.navbar a {
+  text-decoration: none;
+  color: #e0e7ff;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.navbar a:hover {
+  color: white;
+  transform: translateY(-1px);
+}
+
+/* Active link */
+.active-link {
+  color: #ffffff;
+  border-bottom: 2px solid white;
+  padding-bottom: 2px;
+}
+
+/* Button (logout/login) */
+.nav-button {
+  background-color: white;
+  color: #3b82f6;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.nav-button:hover {
+  background-color: #e0e7ff;
+}

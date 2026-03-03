@@ -1,0 +1,58 @@
+<div class="add-expense-container">
+  <div class="card">
+    <h2>Add New Expense</h2>
+
+   <form (ngSubmit)="onSubmit()" #expenseForm="ngForm">
+      <!-- Description -->
+      <div class="form-group">
+        <label>Description</label>
+        <input
+          type="text"
+          placeholder="Enter expense description"
+          [(ngModel)]="description"
+          name="description"
+          required
+        />
+      </div>
+
+      <!-- Amount -->
+      <div class="form-group">
+        <label>Amount</label>
+        <input
+          type="number"
+          placeholder="Enter amount"
+          [(ngModel)]="amount"
+          name="amount"
+          required
+        />
+      </div>
+
+      <!-- Date -->
+      <div class="form-group">
+        <label>Date</label>
+        <input type="date" [(ngModel)]="date" name="date" required />
+      </div>
+
+      <!-- User (hidden) -->
+      <input type="hidden" [(ngModel)]="userId" name="userId" />
+
+      <!-- Category -->
+      <div class="form-group">
+        <label>Category</label>
+            <select [(ngModel)]="categoryId" name="categoryId" required>
+            <option value="" disabled>Select category</option>
+            <option *ngFor="let cat of categories" [ngValue]="cat.id">{{ cat.name }}</option>
+            </select>
+      </div>
+
+      <button type="submit" [disabled]="!expenseForm.form.valid">Add Expense</button>
+
+<button 
+  type="submit" 
+  [disabled]="!expenseForm.form.valid"
+>
+  {{ isEditMode ? 'Update Expense' : 'Add Expense' }}
+</button>
+    </form>
+  </div>
+</div>

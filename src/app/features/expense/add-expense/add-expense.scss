@@ -1,0 +1,86 @@
+.add-expense-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+  font-family: 'Poppins', sans-serif;
+  padding: 20px;
+
+  .card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 40px 30px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    color: #fff;
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-weight: 600;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        label {
+          font-size: 14px;
+          font-weight: 500;
+        }
+
+        input,
+        select {
+          padding: 12px 15px;
+          border-radius: 10px;
+          border: none;
+          outline: none;
+          font-size: 14px;
+          background: rgba(255, 255, 255, 0.15);
+          color: #fff;
+
+          &::placeholder {
+            color: #ddd;
+          }
+        }
+      }
+
+      button {
+        padding: 12px 0;
+        border: none;
+        border-radius: 12px;
+        background: #6c63ff;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.3s;
+
+        &:hover {
+          background: #5548e0;
+          transform: translateY(-2px);
+        }
+
+        &:disabled {
+          background: #444;
+          cursor: not-allowed;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 500px) {
+    .card {
+      padding: 30px 20px;
+    }
+  }
+}

@@ -1,0 +1,16 @@
+<div class="auth-container">
+  <div class="auth-card">
+    <h2 class="auth-title">Login</h2>
+
+    <form>
+      <input type="email" placeholder="Email" [(ngModel)]="email" name="email" required />
+      <input type="password" placeholder="Password" [(ngModel)]="password" name="password" required />
+
+      <button (click)="onLogin()" type="button">Login</button>
+    </form>
+
+    <div class="auth-footer">
+      Don't have an account? <a routerLink="/register">Register</a>
+    </div>
+  </div>
+</div>
